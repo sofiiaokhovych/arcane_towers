@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: f5cc16216e45a42fa92740618f2a55df
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Macelon Halfpixel Top Demo
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 1b5210efcef30424a9e17a9215ea30f1, type: 3}
+  - {fileID: 12800000, guid: 75b1732b6d7674a0abff00ea1cdbdf0c, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

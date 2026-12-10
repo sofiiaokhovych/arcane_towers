@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: H_ArcherAnimator
+  m_Controller: {fileID: 9100000, guid: ca885fbaa8fdd4a52820cd57bffaefd7, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 6a153857fa04046a7bc9381439b0b1d1, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: bcb93f966e3bf4fd285af8117a0eee32, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 54f38c936712c48c1b427b757d46f833, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: f74463c4fa72f4b57b1a003898d37f0f, type: 3}
+  - m_OriginalClip: {fileID: -203655887218126122, guid: 8ff2a045eff92431a81db26850d909c3, type: 3}
+    m_OverrideClip: {fileID: -203655887218126122, guid: 5fb38bd2cbb6d4dd3a098c9027cdfe7e, type: 3}
